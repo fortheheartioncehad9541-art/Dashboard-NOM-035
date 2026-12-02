@@ -1,0 +1,69 @@
+table OUT_CONTROLES
+	lineageTag: b79cb553-3ab7-46ed-b5a2-2804433eca4c
+
+	column CONTROL
+		dataType: string
+		lineageTag: b4a2d134-9c4e-4dda-8f52-075e2ed265a9
+		summarizeBy: none
+		sourceColumn: CONTROL
+
+		annotation SummarizationSetBy = Automatic
+
+	column RESULTADO_OBTENIDO
+		dataType: int64
+		formatString: 0
+		lineageTag: c5c937a8-f441-4e62-83c1-456fd2ffdd4e
+		summarizeBy: sum
+		sourceColumn: RESULTADO_OBTENIDO
+
+		annotation SummarizationSetBy = Automatic
+
+	column RESULTADO_ESPERADO
+		dataType: int64
+		formatString: 0
+		lineageTag: e82304ca-3434-4ee1-ad83-576098e1245b
+		summarizeBy: sum
+		sourceColumn: RESULTADO_ESPERADO
+
+		annotation SummarizationSetBy = Automatic
+
+	column ESTADO_CONTROL
+		dataType: string
+		lineageTag: 7f20366f-b448-440e-a803-b82705e6be61
+		summarizeBy: none
+		sourceColumn: ESTADO_CONTROL
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIFERENCIA
+		dataType: int64
+		formatString: 0
+		lineageTag: 5006da09-868a-4724-b1ac-cd0e2eea8c22
+		summarizeBy: sum
+		sourceColumn: DIFERENCIA
+
+		annotation SummarizationSetBy = Automatic
+
+	column DETALLE_CONTROL
+		dataType: string
+		lineageTag: 264b16c2-bec3-45ab-96c7-e376f81283aa
+		summarizeBy: none
+		sourceColumn: DETALLE_CONTROL
+
+		annotation SummarizationSetBy = Automatic
+
+	partition OUT_CONTROLES = m
+		mode: import
+		source =
+				let
+				  Origen = Excel.Workbook(File.Contents(RutaProyecto & "PQ NOM 035.xlsx"), null, true),
+				  #"Navegación 1" = Origen{[Item = "OUT_CONTROLES", Kind = "Sheet"]}[Data],
+				  #"Encabezados promovidos" = Table.PromoteHeaders(#"Navegación 1", [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"CONTROL", type text}, {"RESULTADO_OBTENIDO", Int64.Type}, {"RESULTADO_ESPERADO", Int64.Type}, {"ESTADO_CONTROL", type text}, {"DIFERENCIA", Int64.Type}, {"DETALLE_CONTROL", type text}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegación
+

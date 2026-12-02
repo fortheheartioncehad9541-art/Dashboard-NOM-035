@@ -1,0 +1,139 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 3471.2746452477786
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 642.96202246940265,
+            "y": 4466.54048457765
+          },
+          "nodeIndex": "OUT_CATEGORIAS",
+          "nodeLineageTag": "fadcbc23-44ef-4e67-b3ae-2f6b416bc62b",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 922.478159304496,
+            "y": 4455.4759311297439
+          },
+          "nodeIndex": "OUT_CONTROLES",
+          "nodeLineageTag": "b79cb553-3ab7-46ed-b5a2-2804433eca4c",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 1190.9838227376501,
+            "y": 4305.0667028214357
+          },
+          "nodeIndex": "OUT_DIMENSIONES",
+          "nodeLineageTag": "67e55535-5544-453d-af8b-79975270aae3",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 1052.6444433175363,
+            "y": 3984.7504856522914
+          },
+          "nodeIndex": "OUT_DOMINIOS",
+          "nodeLineageTag": "f3c89975-66d3-4aea-9f6e-7648fd1ad7df",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 34.626070935004577,
+            "y": 3974.1142132564078
+          },
+          "nodeIndex": "OUT_ENCUESTAS",
+          "nodeLineageTag": "67a9f210-712b-433c-a6bd-5e9387bce874",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 19.132487277432887,
+            "y": 4266.8172314745552
+          },
+          "nodeIndex": "OUT_RESULTADO_GENERAL",
+          "nodeLineageTag": "a8e1aac9-2846-4963-99cd-7ebd5083c46a",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 582.64721336922366,
+            "y": 3708.9380655595874
+          },
+          "nodeIndex": "DIM_CAMPAÑA",
+          "nodeLineageTag": "9163ebbf-fdd0-4a62-a84d-e9fa1b7a65f6",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 51.604211875037521,
+            "y": 3701.5996403745185
+          },
+          "nodeIndex": "DIM_RIESGO",
+          "nodeLineageTag": "52f42358-1a67-4303-a414-adf09682e95d",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 320.48407402465733,
+            "y": 3597.3360812738342
+          },
+          "nodeIndex": "_MEDIDAS",
+          "nodeLineageTag": "4a1db268-b5ce-4c3b-a2c6-13be9ac16f3d",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 9
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 55.5991731349231,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}

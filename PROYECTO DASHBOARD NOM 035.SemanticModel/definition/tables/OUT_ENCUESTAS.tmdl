@@ -1,0 +1,80 @@
+table OUT_ENCUESTAS
+	lineageTag: 67a9f210-712b-433c-a6bd-5e9387bce874
+
+	column Hospital
+		dataType: string
+		lineageTag: 77b7aa18-191c-4ea2-8323-b5473900aefa
+		summarizeBy: none
+		sourceColumn: Hospital
+
+		annotation SummarizationSetBy = Automatic
+
+	column Año
+		dataType: int64
+		formatString: 0
+		lineageTag: e251aa52-e16d-425b-bf99-536e02247d73
+		summarizeBy: sum
+		sourceColumn: Año
+
+		annotation SummarizationSetBy = Automatic
+
+	column Aplicación
+		dataType: string
+		lineageTag: bc5c6c7c-82b6-46b0-987c-c33db0e903fc
+		summarizeBy: none
+		sourceColumn: Aplicación
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_ENCUESTA
+		dataType: string
+		lineageTag: 6d17a521-5a94-476f-b907-62a964511455
+		summarizeBy: none
+		sourceColumn: ID_ENCUESTA
+
+		annotation SummarizationSetBy = Automatic
+
+	column CFINAL
+		dataType: int64
+		formatString: 0
+		lineageTag: b2fcbb76-5831-4410-9aba-0771a055eae1
+		summarizeBy: sum
+		sourceColumn: CFINAL
+
+		annotation SummarizationSetBy = Automatic
+
+	column NIVEL_RIESGO
+		dataType: string
+		lineageTag: 0f3f05fa-fa61-4e30-aba5-0190c924c54d
+		summarizeBy: none
+		sourceColumn: NIVEL_RIESGO
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_CAMPAÑA =
+			
+			OUT_ENCUESTAS[Hospital]
+			    & "|"
+			    & FORMAT(OUT_ENCUESTAS[Año], "0")
+			    & "|"
+			    & OUT_ENCUESTAS[Aplicación]
+		lineageTag: 5251722e-ae70-457e-90cb-fa3094425572
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition OUT_ENCUESTAS = m
+		mode: import
+		source =
+				let
+				  Origen = Excel.Workbook(File.Contents(RutaProyecto & "PQ NOM 035.xlsx"), null, true),
+				  #"Navegación 1" = Origen{[Item = "OUT_ENCUESTAS", Kind = "Sheet"]}[Data],
+				  #"Encabezados promovidos" = Table.PromoteHeaders(#"Navegación 1", [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"Hospital", type text}, {"Año", Int64.Type}, {"Aplicación", type text}, {"ID_ENCUESTA", type text}, {"CFINAL", Int64.Type}, {"NIVEL_RIESGO", type text}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegación
+

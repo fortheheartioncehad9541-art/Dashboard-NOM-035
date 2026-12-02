@@ -1,0 +1,27 @@
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-MX
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["OUT_ENCUESTAS","OUT_DIMENSIONES","OUT_DOMINIOS","OUT_CATEGORIAS","OUT_CONTROLES","OUT_RESULTADO_GENERAL","_MEDIDAS","RutaProyecto"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table OUT_ENCUESTAS
+ref table OUT_DIMENSIONES
+ref table OUT_DOMINIOS
+ref table OUT_CATEGORIAS
+ref table OUT_CONTROLES
+ref table OUT_RESULTADO_GENERAL
+ref table DIM_CAMPAÑA
+ref table DIM_RIESGO
+ref table _MEDIDAS
+
+ref cultureInfo es-ES
+

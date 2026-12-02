@@ -1,0 +1,110 @@
+table OUT_CATEGORIAS
+	lineageTag: fadcbc23-44ef-4e67-b3ae-2f6b416bc62b
+
+	column Hospital
+		dataType: string
+		lineageTag: 7e6739a4-e628-4cf9-8126-0eaaf190bc1f
+		summarizeBy: none
+		sourceColumn: Hospital
+
+		annotation SummarizationSetBy = Automatic
+
+	column Año
+		dataType: int64
+		formatString: 0
+		lineageTag: 80d985e1-0914-48be-9b01-5c75c6eaa82c
+		summarizeBy: sum
+		sourceColumn: Año
+
+		annotation SummarizationSetBy = Automatic
+
+	column Aplicación
+		dataType: string
+		lineageTag: 954e94fa-5737-4540-b850-075b37cd02cc
+		summarizeBy: none
+		sourceColumn: Aplicación
+
+		annotation SummarizationSetBy = Automatic
+
+	column CATEGORÍA
+		dataType: string
+		lineageTag: 402813ed-9cd3-42eb-ace7-ec24267a850b
+		summarizeBy: none
+		sourceColumn: CATEGORÍA
+
+		annotation SummarizationSetBy = Automatic
+
+	column NIVEL_RIESGO_CATEGORIA
+		dataType: string
+		lineageTag: 9a707d8e-730c-4a18-91f5-bec0491d3a6d
+		summarizeBy: none
+		sourceColumn: NIVEL_RIESGO_CATEGORIA
+		sortByColumn: ORDEN_RIESGO
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column PERSONAS
+		dataType: int64
+		formatString: 0
+		lineageTag: fc94211e-0214-4ad0-b19f-1c3286320b3d
+		summarizeBy: sum
+		sourceColumn: PERSONAS
+
+		annotation SummarizationSetBy = Automatic
+
+	column TOTAL_PERSONAS
+		dataType: int64
+		formatString: 0
+		lineageTag: cc36925b-963f-4678-a931-be5748115b62
+		summarizeBy: sum
+		sourceColumn: TOTAL_PERSONAS
+
+		annotation SummarizationSetBy = Automatic
+
+	column PORCENTAJE_CATEGORIA
+		dataType: double
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 83efea6c-8724-497a-b532-fe12d918327d
+		summarizeBy: sum
+		sourceColumn: PORCENTAJE_CATEGORIA
+
+		annotation SummarizationSetBy = Automatic
+
+	column ORDEN_RIESGO
+		dataType: int64
+		formatString: 0
+		lineageTag: 8e4e2f2b-6ef1-498d-983a-0e3758b0b15f
+		summarizeBy: sum
+		sourceColumn: ORDEN_RIESGO
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_CAMPAÑA =
+			
+			OUT_CATEGORIAS[Hospital]
+			    & "|"
+			    & FORMAT(OUT_CATEGORIAS[Año], "0")
+			    & "|"
+			    & OUT_CATEGORIAS[Aplicación]
+		lineageTag: 0adea857-f807-4194-b758-8b018cb1e953
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition OUT_CATEGORIAS = m
+		mode: import
+		source =
+				let
+				  Origen = Excel.Workbook(File.Contents(RutaProyecto & "PQ NOM 035.xlsx"), null, true),
+				  #"Navegación 1" = Origen{[Item = "OUT_CATEGORIAS", Kind = "Sheet"]}[Data],
+				  #"Encabezados promovidos" = Table.PromoteHeaders(#"Navegación 1", [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"Hospital", type text}, {"Año", Int64.Type}, {"Aplicación", type text}, {"CATEGORÍA", type text}, {"NIVEL_RIESGO_CATEGORIA", type text}, {"PERSONAS", Int64.Type}, {"TOTAL_PERSONAS", Int64.Type}, {"PORCENTAJE_CATEGORIA", type number}, {"ORDEN_RIESGO", Int64.Type}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegación
+

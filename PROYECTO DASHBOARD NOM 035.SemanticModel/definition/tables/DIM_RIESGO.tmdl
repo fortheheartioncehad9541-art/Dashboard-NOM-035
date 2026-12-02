@@ -1,0 +1,39 @@
+table DIM_RIESGO
+	lineageTag: 52f42358-1a67-4303-a414-adf09682e95d
+
+	column NIVEL_RIESGO
+		lineageTag: 9fa93121-0031-42b5-8be2-ad7b325f9751
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [NIVEL_RIESGO]
+
+		annotation SummarizationSetBy = Automatic
+
+	column ORDEN_RIESGO
+		isHidden
+		formatString: 0
+		lineageTag: 996bb5eb-2e6a-42af-bd01-4a41c812cb89
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [ORDEN_RIESGO]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DIM_RIESGO = calculated
+		mode: import
+		source =
+				
+				DATATABLE(
+				    "NIVEL_RIESGO", STRING,
+				    "ORDEN_RIESGO", INTEGER,
+				    {
+				        {"Nulo", 1},
+				        {"Bajo", 2},
+				        {"Medio", 3},
+				        {"Alto", 4},
+				        {"Muy alto", 5}
+				    }
+				)
+
+	annotation PBI_Id = e9a70a1d679c4095ba53efe2f8757a73
+

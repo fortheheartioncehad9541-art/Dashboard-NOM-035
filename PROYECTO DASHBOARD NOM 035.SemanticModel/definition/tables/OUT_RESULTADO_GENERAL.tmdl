@@ -1,0 +1,102 @@
+table OUT_RESULTADO_GENERAL
+	lineageTag: a8e1aac9-2846-4963-99cd-7ebd5083c46a
+
+	column Hospital
+		dataType: string
+		lineageTag: 14eb9774-60da-45ce-b3ff-597b4873179a
+		summarizeBy: none
+		sourceColumn: Hospital
+
+		annotation SummarizationSetBy = Automatic
+
+	column Año
+		dataType: int64
+		formatString: 0
+		lineageTag: 006af74f-bc79-4c96-bf48-8c7e62e3d703
+		summarizeBy: sum
+		sourceColumn: Año
+
+		annotation SummarizationSetBy = Automatic
+
+	column Aplicación
+		dataType: string
+		lineageTag: 30c97709-3d3a-4d86-8ebf-aee9791a2fc8
+		summarizeBy: none
+		sourceColumn: Aplicación
+
+		annotation SummarizationSetBy = Automatic
+
+	column NIVEL_RIESGO
+		dataType: string
+		lineageTag: d0c929d8-0d6e-4425-8f61-4029671f9545
+		summarizeBy: none
+		sourceColumn: NIVEL_RIESGO
+		sortByColumn: ORDEN_RIESGO
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column PERSONAS
+		dataType: int64
+		formatString: 0
+		lineageTag: 53b5d43e-3ec2-4f61-b83f-0613a98d95a1
+		summarizeBy: sum
+		sourceColumn: PERSONAS
+
+		annotation SummarizationSetBy = Automatic
+
+	column TOTAL_PERSONAS
+		dataType: int64
+		formatString: 0
+		lineageTag: 585b1184-1256-4efc-b7a4-898d34dfb147
+		summarizeBy: sum
+		sourceColumn: TOTAL_PERSONAS
+
+		annotation SummarizationSetBy = Automatic
+
+	column PORCENTAJE_RIESGO
+		dataType: double
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 7c469443-8a08-4611-8800-fe6bb4a983f4
+		summarizeBy: sum
+		sourceColumn: PORCENTAJE_RIESGO
+
+		annotation SummarizationSetBy = Automatic
+
+	column ORDEN_RIESGO
+		dataType: int64
+		formatString: 0
+		lineageTag: e54aabc6-de83-4c88-8638-b323f52d0e28
+		summarizeBy: sum
+		sourceColumn: ORDEN_RIESGO
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_CAMPAÑA =
+			
+			OUT_RESULTADO_GENERAL[Hospital]
+			    & "|"
+			    & FORMAT(OUT_RESULTADO_GENERAL[Año], "0")
+			    & "|"
+			    & OUT_RESULTADO_GENERAL[Aplicación]
+		lineageTag: bba7b5ea-a4ff-48cf-bc22-97d8440e2a28
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition OUT_RESULTADO_GENERAL = m
+		mode: import
+		source =
+				let
+				  Origen = Excel.Workbook(File.Contents(RutaProyecto & "PQ NOM 035.xlsx"), null, true),
+				  #"Navegación 1" = Origen{[Item = "OUT_RESULTADO_GENERAL", Kind = "Sheet"]}[Data],
+				  #"Encabezados promovidos" = Table.PromoteHeaders(#"Navegación 1", [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"Hospital", type text}, {"Año", Int64.Type}, {"Aplicación", type text}, {"NIVEL_RIESGO", type text}, {"PERSONAS", Int64.Type}, {"TOTAL_PERSONAS", Int64.Type}, {"PORCENTAJE_RIESGO", type number}, {"ORDEN_RIESGO", Int64.Type}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegación
+

@@ -1,0 +1,132 @@
+table OUT_DIMENSIONES
+	lineageTag: 67e55535-5544-453d-af8b-79975270aae3
+
+	column Hospital
+		dataType: string
+		lineageTag: 06beec4b-1197-4d12-9049-daf596da38a1
+		summarizeBy: none
+		sourceColumn: Hospital
+
+		annotation SummarizationSetBy = Automatic
+
+	column Año
+		dataType: int64
+		formatString: 0
+		lineageTag: 4eb6a3fa-7674-42bf-a7cb-76d9b2a12c76
+		summarizeBy: sum
+		sourceColumn: Año
+
+		annotation SummarizationSetBy = Automatic
+
+	column Aplicación
+		dataType: string
+		lineageTag: ca05078a-1c5b-41c9-978a-41917670d379
+		summarizeBy: none
+		sourceColumn: Aplicación
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_ENCUESTA
+		dataType: string
+		lineageTag: 6cce218c-ede9-4919-8b38-e0759e8b4630
+		summarizeBy: none
+		sourceColumn: ID_ENCUESTA
+
+		annotation SummarizationSetBy = Automatic
+
+	column CATEGORÍA
+		dataType: string
+		lineageTag: f58465b1-c7e8-4a9c-8a6d-7018ec30dbf2
+		summarizeBy: none
+		sourceColumn: CATEGORÍA
+
+		annotation SummarizationSetBy = Automatic
+
+	column DOMINIO
+		dataType: string
+		lineageTag: cac596b9-77bb-4d71-858d-0eeb545e7720
+		summarizeBy: none
+		sourceColumn: DOMINIO
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIMENSIÓN
+		dataType: string
+		lineageTag: d75577c6-1d88-4190-b437-3b8052595ba5
+		summarizeBy: none
+		sourceColumn: DIMENSIÓN
+
+		annotation SummarizationSetBy = Automatic
+
+	column CDIM
+		dataType: int64
+		formatString: 0
+		lineageTag: cffa7e79-63bc-42e4-b78c-eb6736a98713
+		summarizeBy: sum
+		sourceColumn: CDIM
+
+		annotation SummarizationSetBy = Automatic
+
+	column RESPUESTAS_VALIDAS
+		dataType: int64
+		formatString: 0
+		lineageTag: b4a0b520-ea49-4179-98ea-0adcea8a832c
+		summarizeBy: sum
+		sourceColumn: RESPUESTAS_VALIDAS
+
+		annotation SummarizationSetBy = Automatic
+
+	column RESPUESTAS_DESFAVORABLES
+		dataType: int64
+		formatString: 0
+		lineageTag: 1d5a7643-badb-46af-a24b-cc2747f87733
+		summarizeBy: sum
+		sourceColumn: RESPUESTAS_DESFAVORABLES
+
+		annotation SummarizationSetBy = Automatic
+
+	column MAXIMO_APLICABLE
+		dataType: int64
+		formatString: 0
+		lineageTag: bff5d643-df16-4d00-bfe9-7f11116676d9
+		summarizeBy: sum
+		sourceColumn: MAXIMO_APLICABLE
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTENSIDAD_RELATIVA
+		dataType: double
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: f65fdc01-40ec-4c74-b56f-790ea3f933c0
+		summarizeBy: sum
+		sourceColumn: INTENSIDAD_RELATIVA
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_CAMPAÑA =
+			
+			OUT_DIMENSIONES[Hospital]
+			    & "|"
+			    & FORMAT(OUT_DIMENSIONES[Año], "0")
+			    & "|"
+			    & OUT_DIMENSIONES[Aplicación]
+		lineageTag: 94d53928-605a-476c-990e-1d3919ca8057
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition OUT_DIMENSIONES = m
+		mode: import
+		source =
+				let
+				  Origen = Excel.Workbook(File.Contents(RutaProyecto & "PQ NOM 035.xlsx"), null, true),
+				  #"Navegación 1" = Origen{[Item = "OUT_DIMENSIONES", Kind = "Sheet"]}[Data],
+				  #"Encabezados promovidos" = Table.PromoteHeaders(#"Navegación 1", [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"DIMENSIÓN", type text}, {"DOMINIO", type text}, {"CATEGORÍA", type text}, {"Hospital", type text}, {"Año", Int64.Type}, {"Aplicación", type text}, {"ID_ENCUESTA", type text}, {"CDIM", Int64.Type}, {"RESPUESTAS_VALIDAS", Int64.Type}, {"RESPUESTAS_DESFAVORABLES", Int64.Type}, {"MAXIMO_APLICABLE", Int64.Type}, {"INTENSIDAD_RELATIVA", type number}})
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegación
+

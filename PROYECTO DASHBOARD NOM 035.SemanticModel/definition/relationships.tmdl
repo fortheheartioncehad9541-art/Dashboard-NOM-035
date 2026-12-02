@@ -1,0 +1,20 @@
+relationship 20c89892-bd73-c765-1772-70a249646559
+	fromColumn: OUT_ENCUESTAS.ID_CAMPAÑA
+	toColumn: DIM_CAMPAÑA.ID_CAMPAÑA
+
+relationship 74ff9c76-4b41-48f4-11e1-80dcd81ef539
+	fromColumn: OUT_CATEGORIAS.ID_CAMPAÑA
+	toColumn: DIM_CAMPAÑA.ID_CAMPAÑA
+
+relationship b62fdd4b-d44a-e3e6-2d57-3a2535d78a5f
+	fromColumn: OUT_DOMINIOS.ID_CAMPAÑA
+	toColumn: DIM_CAMPAÑA.ID_CAMPAÑA
+
+relationship 34140d30-7755-96a4-94a2-dae23d8833b1
+	fromColumn: OUT_DIMENSIONES.ID_CAMPAÑA
+	toColumn: DIM_CAMPAÑA.ID_CAMPAÑA
+
+relationship 17069031-51ad-79d1-e4d3-7b2a7b2b2248
+	fromColumn: OUT_RESULTADO_GENERAL.ID_CAMPAÑA
+	toColumn: DIM_CAMPAÑA.ID_CAMPAÑA
+

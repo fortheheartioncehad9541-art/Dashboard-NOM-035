@@ -1,0 +1,6256 @@
+cultureInfo es-ES
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "out_encuesta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_ENCUESTAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "out encuesta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "OUT_ENCUESTAS": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_encuesta.hospital": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_ENCUESTAS",
+			          "ConceptualProperty": "Hospital"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hospital": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "infirmary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "hospice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sickbay": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sanatorium": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "clinic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "out_encuesta.año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_ENCUESTAS",
+			          "ConceptualProperty": "Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_encuesta.aplicación": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_ENCUESTAS",
+			          "ConceptualProperty": "Aplicación"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "aplicación": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_encuesta.id_encuesta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_ENCUESTAS",
+			          "ConceptualProperty": "ID_ENCUESTA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id encuesta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_ENCUESTA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification encuesta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity encuesta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier encuesta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential encuesta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "Encuesta N°": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "out_encuesta.cfinal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_ENCUESTAS",
+			          "ConceptualProperty": "CFINAL"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cfinal": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_encuesta.nivel_riesgo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_ENCUESTAS",
+			          "ConceptualProperty": "NIVEL_RIESGO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nivel riesgo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NIVEL_RIESGO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_encuesta.id_campaña": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_ENCUESTAS",
+			          "ConceptualProperty": "ID_CAMPAÑA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id campaña": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_CAMPAÑA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "out_dimensione": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DIMENSIONES"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "out dimensione": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "OUT_DIMENSIONES": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_dimensione.hospital": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DIMENSIONES",
+			          "ConceptualProperty": "Hospital"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hospital": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "infirmary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "hospice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sickbay": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sanatorium": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "clinic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "out_dimensione.año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DIMENSIONES",
+			          "ConceptualProperty": "Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_dimensione.aplicación": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DIMENSIONES",
+			          "ConceptualProperty": "Aplicación"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "aplicación": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_dimensione.id_encuesta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DIMENSIONES",
+			          "ConceptualProperty": "ID_ENCUESTA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id encuesta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_ENCUESTA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification encuesta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity encuesta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier encuesta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential encuesta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "out_dimensione.categoría": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DIMENSIONES",
+			          "ConceptualProperty": "CATEGORÍA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "categoría": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_dimensione.dominio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DIMENSIONES",
+			          "ConceptualProperty": "DOMINIO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dominio": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_dimensione.dimensión": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DIMENSIONES",
+			          "ConceptualProperty": "DIMENSIÓN"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dimensión": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_dimensione.cdim": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DIMENSIONES",
+			          "ConceptualProperty": "CDIM"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cdim": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_dimensione.respuestas_valida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DIMENSIONES",
+			          "ConceptualProperty": "RESPUESTAS_VALIDAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "respuestas valida": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "respuesta valida": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "RESPUESTAS_VALIDAS": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_dimensione.respuestas_desfavorable": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DIMENSIONES",
+			          "ConceptualProperty": "RESPUESTAS_DESFAVORABLES"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "respuestas desfavorable": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "respuesta desfavorable": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "RESPUESTAS_DESFAVORABLES": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_dimensione.maximo_aplicable": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DIMENSIONES",
+			          "ConceptualProperty": "MAXIMO_APLICABLE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "maximo aplicable": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "MAXIMO_APLICABLE": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_dimensione.intensidad_relativa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DIMENSIONES",
+			          "ConceptualProperty": "INTENSIDAD_RELATIVA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "intensidad relativa": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "INTENSIDAD_RELATIVA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_dimensione.id_campaña": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DIMENSIONES",
+			          "ConceptualProperty": "ID_CAMPAÑA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id campaña": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_CAMPAÑA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "out_dominio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DOMINIOS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "out dominio": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "OUT_DOMINIOS": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_dominio.hospital": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DOMINIOS",
+			          "ConceptualProperty": "Hospital"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hospital": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "infirmary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "hospice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sickbay": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sanatorium": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "clinic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "out_dominio.año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DOMINIOS",
+			          "ConceptualProperty": "Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_dominio.aplicación": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DOMINIOS",
+			          "ConceptualProperty": "Aplicación"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "aplicación": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_dominio.dominio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DOMINIOS",
+			          "ConceptualProperty": "DOMINIO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dominio": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_dominio.nivel_riesgo_dominio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DOMINIOS",
+			          "ConceptualProperty": "NIVEL_RIESGO_DOMINIO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nivel riesgo dominio": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NIVEL_RIESGO_DOMINIO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_dominio.persona": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DOMINIOS",
+			          "ConceptualProperty": "PERSONAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "persona": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "facade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "façade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "personality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "role": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "person": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "personage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "character": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "guise": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "front": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "out_dominio.total_persona": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DOMINIOS",
+			          "ConceptualProperty": "TOTAL_PERSONAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total persona": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TOTAL_PERSONAS": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "aggregate persona": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall persona": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "total facade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total façade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total personality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total role": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total person": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total personage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total character": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "out_dominio.porcentaje": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DOMINIOS",
+			          "ConceptualProperty": "PORCENTAJE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "porcentaje": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_dominio.orden_riesgo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DOMINIOS",
+			          "ConceptualProperty": "ORDEN_RIESGO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "orden riesgo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ORDEN_RIESGO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_dominio.id_campaña": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_DOMINIOS",
+			          "ConceptualProperty": "ID_CAMPAÑA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id campaña": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_CAMPAÑA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "out_categoria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CATEGORIAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "out categoria": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "OUT_CATEGORIAS": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_categoria.hospital": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CATEGORIAS",
+			          "ConceptualProperty": "Hospital"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hospital": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "infirmary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "hospice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sickbay": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sanatorium": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "clinic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "out_categoria.año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CATEGORIAS",
+			          "ConceptualProperty": "Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_categoria.aplicación": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CATEGORIAS",
+			          "ConceptualProperty": "Aplicación"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "aplicación": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_categoria.categoría": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CATEGORIAS",
+			          "ConceptualProperty": "CATEGORÍA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "categoría": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_categoria.nivel_riesgo_categoria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CATEGORIAS",
+			          "ConceptualProperty": "NIVEL_RIESGO_CATEGORIA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nivel riesgo categoria": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NIVEL_RIESGO_CATEGORIA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_categoria.persona": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CATEGORIAS",
+			          "ConceptualProperty": "PERSONAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "persona": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "facade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "façade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "personality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "role": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "person": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "personage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "character": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "guise": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "front": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "out_categoria.total_persona": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CATEGORIAS",
+			          "ConceptualProperty": "TOTAL_PERSONAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total persona": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TOTAL_PERSONAS": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "aggregate persona": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall persona": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "total facade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total façade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total personality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total role": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total person": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total personage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total character": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "out_categoria.porcentaje_categoria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CATEGORIAS",
+			          "ConceptualProperty": "PORCENTAJE_CATEGORIA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "porcentaje categoria": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "PORCENTAJE_CATEGORIA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_categoria.orden_riesgo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CATEGORIAS",
+			          "ConceptualProperty": "ORDEN_RIESGO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "orden riesgo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ORDEN_RIESGO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_categoria.id_campaña": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CATEGORIAS",
+			          "ConceptualProperty": "ID_CAMPAÑA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id campaña": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_CAMPAÑA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "out_controle": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CONTROLES"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "out controle": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "OUT_CONTROLES": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_controle.control": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CONTROLES",
+			          "ConceptualProperty": "CONTROL"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "control": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "regulator": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "controller": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "governor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "rheostat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "resistor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "mechanism": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "device": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "switch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "jurisdiction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "domination": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "out_controle.resultado_obtenido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CONTROLES",
+			          "ConceptualProperty": "RESULTADO_OBTENIDO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "resultado obtenido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "RESULTADO_OBTENIDO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_controle.resultado_esperado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CONTROLES",
+			          "ConceptualProperty": "RESULTADO_ESPERADO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "resultado esperado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "RESULTADO_ESPERADO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_controle.estado_control": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CONTROLES",
+			          "ConceptualProperty": "ESTADO_CONTROL"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "estado control": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ESTADO_CONTROL": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "estado regulator": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "estado controller": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "estado governor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "estado rheostat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "estado resistor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "estado mechanism": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "estado device": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "estado switch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "estado jurisdiction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "estado domination": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "out_controle.diferencia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CONTROLES",
+			          "ConceptualProperty": "DIFERENCIA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "diferencia": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_controle.detalle_control": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_CONTROLES",
+			          "ConceptualProperty": "DETALLE_CONTROL"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "detalle control": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "DETALLE_CONTROL": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "detalle regulator": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "detalle controller": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "detalle governor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "detalle rheostat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "detalle resistor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "detalle mechanism": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "detalle device": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "detalle switch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "detalle jurisdiction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "detalle domination": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "out_resultado_general": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_RESULTADO_GENERAL"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "out resultado general": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "OUT_RESULTADO_GENERAL": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_resultado_general.hospital": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_RESULTADO_GENERAL",
+			          "ConceptualProperty": "Hospital"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hospital": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "infirmary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "hospice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sickbay": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sanatorium": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "clinic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "out_resultado_general.año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_RESULTADO_GENERAL",
+			          "ConceptualProperty": "Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_resultado_general.aplicación": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_RESULTADO_GENERAL",
+			          "ConceptualProperty": "Aplicación"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "aplicación": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "out_resultado_general.nivel_riesgo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_RESULTADO_GENERAL",
+			          "ConceptualProperty": "NIVEL_RIESGO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nivel riesgo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NIVEL_RIESGO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_resultado_general.persona": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_RESULTADO_GENERAL",
+			          "ConceptualProperty": "PERSONAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "persona": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "facade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "façade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "personality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "role": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "person": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "personage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "character": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "guise": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "front": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "out_resultado_general.total_persona": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_RESULTADO_GENERAL",
+			          "ConceptualProperty": "TOTAL_PERSONAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total persona": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TOTAL_PERSONAS": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "aggregate persona": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall persona": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "total facade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total façade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total personality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total role": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total person": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total personage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total character": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "out_resultado_general.porcentaje_riesgo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_RESULTADO_GENERAL",
+			          "ConceptualProperty": "PORCENTAJE_RIESGO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "porcentaje riesgo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "PORCENTAJE_RIESGO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_resultado_general.orden_riesgo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_RESULTADO_GENERAL",
+			          "ConceptualProperty": "ORDEN_RIESGO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "orden riesgo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ORDEN_RIESGO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "out_resultado_general.id_campaña": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "OUT_RESULTADO_GENERAL",
+			          "ConceptualProperty": "ID_CAMPAÑA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id campaña": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_CAMPAÑA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "dim_campaña": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DIM_CAMPAÑA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim campaña": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "DIM_CAMPAÑA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_campaña.id_campaña": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DIM_CAMPAÑA",
+			          "ConceptualProperty": "ID_CAMPAÑA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id campaña": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_CAMPAÑA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential campaña": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "dim_campaña.hospital": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DIM_CAMPAÑA",
+			          "ConceptualProperty": "Hospital"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hospital": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "infirmary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "hospice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sickbay": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sanatorium": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "clinic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "dim_campaña.año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DIM_CAMPAÑA",
+			          "ConceptualProperty": "Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_campaña.aplicación": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DIM_CAMPAÑA",
+			          "ConceptualProperty": "Aplicación"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "aplicación": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_campaña.HTML_KPI_riesgo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DIM_CAMPAÑA",
+			          "ConceptualProperty": "HTML KPI Riesgo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "HTML KPI riesgo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_riesgo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DIM_RIESGO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim riesgo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "DIM_RIESGO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_riesgo.nivel_riesgo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DIM_RIESGO",
+			          "ConceptualProperty": "NIVEL_RIESGO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nivel riesgo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NIVEL_RIESGO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_riesgo.orden_riesgo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DIM_RIESGO",
+			          "ConceptualProperty": "ORDEN_RIESGO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "orden riesgo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ORDEN_RIESGO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "Medidas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.total_encuestas": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "Total Encuestas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total encuestas": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate encuesta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall encuesta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.promedio_CFINAL": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "Promedio CFINAL"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "promedio CFINAL": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Promedio de calificación": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.personas_alto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "Personas Alto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "personas alto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "alto": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.personas_muy_alto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "Personas Muy Alto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "personas muy alto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.personas_alto_o_muy_alto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "Personas Alto o Muy Alto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "personas alto o muy alto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.alto_o_muy_alto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "% Alto o Muy Alto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% alto o muy alto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage alto o muy alto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "pct alto o muy alto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "Niveles alto + muy alto": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.intensidad_dimensional": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "Intensidad Dimensional"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "intensidad dimensional": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.prevalencia_desfavorable": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "Prevalencia Desfavorable"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "prevalencia desfavorable": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.categoría_prioritaria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "Categoría Prioritaria"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "categoría prioritaria": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.riesgo_categoría_prioritaria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "% Riesgo categoría prioritaria"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% riesgo categoría prioritaria": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage riesgo categoría prioritaria": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "pct riesgo categoría prioritaria": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "Niveles alto + muy alto": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.categoría": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "% Categoría"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% categoría": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage categoría": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "pct categoría": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.color_máximo_categoría": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "Color Máximo Categoría"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "color máximo categoría": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.color_texto_máximo_categoría": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "Color Texto Máximo Categoría"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "color texto máximo categoría": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.dominio_prioritario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "Dominio Prioritario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dominio prioritario": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.riesgo_dominio_prioritario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "% Riesgo Dominio Prioritario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% riesgo dominio prioritario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage riesgo dominio prioritario": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "pct riesgo dominio prioritario": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "Niveles alto + muy alto": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.dominio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "% Dominio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% dominio": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage dominio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "pct dominio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.color_máximo_dominio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "Color Máximo Dominio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "color máximo dominio": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.color_texto_máximo_dominio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "Color Texto Máximo Dominio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "color texto máximo dominio": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.dimensión_mayor_intensidad": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "Dimensión Mayor Intensidad"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dimensión mayor intensidad": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Mayor Intensidad": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.mayor_intensidad_dimensional": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_MEDIDAS",
+			          "ConceptualProperty": "% Mayor Intensidad Dimensional"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% mayor intensidad dimensional": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage mayor intensidad dimensional": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "pct mayor intensidad dimensional": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "Intensidad relativa": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "out_resultado_general_has_dim_campaña": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_RESULTADO_GENERAL"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_resultado_general": {
+			          "Target": {
+			            "Entity": "out_resultado_general"
+			          }
+			        },
+			        "dim_campaña": {
+			          "Target": {
+			            "Entity": "dim_campaña"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_resultado_general"
+			            },
+			            "Object": {
+			              "Role": "dim_campaña"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_resultado_general_have_dim_campañas"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_campaña"
+			            },
+			            "Object": {
+			              "Role": "out_resultado_general"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_campañas_have_out_resultado_general"
+			        }
+			      ]
+			    },
+			    "out_categoria_has_dim_campaña": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CATEGORIAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_categoria": {
+			          "Target": {
+			            "Entity": "out_categoria"
+			          }
+			        },
+			        "dim_campaña": {
+			          "Target": {
+			            "Entity": "dim_campaña"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_categoria"
+			            },
+			            "Object": {
+			              "Role": "dim_campaña"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_categoria_have_dim_campañas"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_campaña"
+			            },
+			            "Object": {
+			              "Role": "out_categoria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_campañas_have_out_categoria"
+			        }
+			      ]
+			    },
+			    "out_dominio_has_dim_campaña": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DOMINIOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dominio": {
+			          "Target": {
+			            "Entity": "out_dominio"
+			          }
+			        },
+			        "dim_campaña": {
+			          "Target": {
+			            "Entity": "dim_campaña"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dominio"
+			            },
+			            "Object": {
+			              "Role": "dim_campaña"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dominio_have_dim_campañas"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_campaña"
+			            },
+			            "Object": {
+			              "Role": "out_dominio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_campañas_have_out_dominio"
+			        }
+			      ]
+			    },
+			    "out_dimensione_has_dim_campaña": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DIMENSIONES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dimensione": {
+			          "Target": {
+			            "Entity": "out_dimensione"
+			          }
+			        },
+			        "dim_campaña": {
+			          "Target": {
+			            "Entity": "dim_campaña"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dimensione"
+			            },
+			            "Object": {
+			              "Role": "dim_campaña"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dimensione_have_dim_campañas"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_campaña"
+			            },
+			            "Object": {
+			              "Role": "out_dimensione"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_campañas_have_out_dimensione"
+			        }
+			      ]
+			    },
+			    "out_encuesta_has_dim_campaña": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_ENCUESTAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_encuesta": {
+			          "Target": {
+			            "Entity": "out_encuesta"
+			          }
+			        },
+			        "dim_campaña": {
+			          "Target": {
+			            "Entity": "dim_campaña"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_encuesta"
+			            },
+			            "Object": {
+			              "Role": "dim_campaña"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_encuesta_have_dim_campañas"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_campaña"
+			            },
+			            "Object": {
+			              "Role": "out_encuesta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_campañas_have_out_encuesta"
+			        }
+			      ]
+			    },
+			    "entity__medida_has_mayor_intensidad_dimensional": {
+			      "Binding": {
+			        "ConceptualEntity": "_MEDIDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity__medida": {
+			          "Target": {
+			            "Entity": "entity__medida"
+			          }
+			        },
+			        "entity__medida.mayor_intensidad_dimensional": {
+			          "Target": {
+			            "Entity": "entity__medida.mayor_intensidad_dimensional"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity__medida"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.mayor_intensidad_dimensional"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Phrasing_medidas_have__mayor_intensidad_dimensional"
+			        }
+			      ]
+			    },
+			    "entity__medida_has_dimensión_mayor_intensidad": {
+			      "Binding": {
+			        "ConceptualEntity": "_MEDIDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity__medida": {
+			          "Target": {
+			            "Entity": "entity__medida"
+			          }
+			        },
+			        "entity__medida.dimensión_mayor_intensidad": {
+			          "Target": {
+			            "Entity": "entity__medida.dimensión_mayor_intensidad"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity__medida"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.dimensión_mayor_intensidad"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Phrasing_medidas_have_dimensión_mayor_intensidad"
+			        }
+			      ]
+			    },
+			    "out_dominio_has_entity__medida_color_texto_máximo_dominio": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DOMINIOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dominio": {
+			          "Target": {
+			            "Entity": "out_dominio"
+			          }
+			        },
+			        "entity__medida.color_texto_máximo_dominio": {
+			          "Target": {
+			            "Entity": "entity__medida.color_texto_máximo_dominio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dominio"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.color_texto_máximo_dominio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dominio_have_color_texto_máximo_dominio"
+			        }
+			      ]
+			    },
+			    "out_dominio_has_entity__medida_color_máximo_dominio": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DOMINIOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dominio": {
+			          "Target": {
+			            "Entity": "out_dominio"
+			          }
+			        },
+			        "entity__medida.color_máximo_dominio": {
+			          "Target": {
+			            "Entity": "entity__medida.color_máximo_dominio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dominio"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.color_máximo_dominio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dominio_have_color_máximo_dominio"
+			        }
+			      ]
+			    },
+			    "out_dominio_has_entity__medida_dominio": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DOMINIOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dominio": {
+			          "Target": {
+			            "Entity": "out_dominio"
+			          }
+			        },
+			        "entity__medida.dominio": {
+			          "Target": {
+			            "Entity": "entity__medida.dominio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dominio"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.dominio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dominio_have__dominio"
+			        }
+			      ]
+			    },
+			    "out_dominio_has_entity__medida_riesgo_dominio_prioritario": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DOMINIOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dominio": {
+			          "Target": {
+			            "Entity": "out_dominio"
+			          }
+			        },
+			        "entity__medida.riesgo_dominio_prioritario": {
+			          "Target": {
+			            "Entity": "entity__medida.riesgo_dominio_prioritario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dominio"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.riesgo_dominio_prioritario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dominio_have__riesgo_dominio_prioritario"
+			        }
+			      ]
+			    },
+			    "entity__medida_has_dominio_prioritario": {
+			      "Binding": {
+			        "ConceptualEntity": "_MEDIDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity__medida": {
+			          "Target": {
+			            "Entity": "entity__medida"
+			          }
+			        },
+			        "entity__medida.dominio_prioritario": {
+			          "Target": {
+			            "Entity": "entity__medida.dominio_prioritario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity__medida"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.dominio_prioritario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Phrasing_medidas_have_dominio_prioritario"
+			        }
+			      ]
+			    },
+			    "out_categoria_has_entity__medida_color_texto_máximo_categoría": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CATEGORIAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_categoria": {
+			          "Target": {
+			            "Entity": "out_categoria"
+			          }
+			        },
+			        "entity__medida.color_texto_máximo_categoría": {
+			          "Target": {
+			            "Entity": "entity__medida.color_texto_máximo_categoría"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_categoria"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.color_texto_máximo_categoría"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_categoria_have_color_texto_máximo_categoría"
+			        }
+			      ]
+			    },
+			    "out_categoria_has_entity__medida_color_máximo_categoría": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CATEGORIAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_categoria": {
+			          "Target": {
+			            "Entity": "out_categoria"
+			          }
+			        },
+			        "entity__medida.color_máximo_categoría": {
+			          "Target": {
+			            "Entity": "entity__medida.color_máximo_categoría"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_categoria"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.color_máximo_categoría"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_categoria_have_color_máximo_categoría"
+			        }
+			      ]
+			    },
+			    "out_categoria_has_entity__medida_categoría": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CATEGORIAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_categoria": {
+			          "Target": {
+			            "Entity": "out_categoria"
+			          }
+			        },
+			        "entity__medida.categoría": {
+			          "Target": {
+			            "Entity": "entity__medida.categoría"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_categoria"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.categoría"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_categoria_have__categoría"
+			        }
+			      ]
+			    },
+			    "out_categoria_has_entity__medida_riesgo_categoría_prioritaria": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CATEGORIAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_categoria": {
+			          "Target": {
+			            "Entity": "out_categoria"
+			          }
+			        },
+			        "entity__medida.riesgo_categoría_prioritaria": {
+			          "Target": {
+			            "Entity": "entity__medida.riesgo_categoría_prioritaria"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_categoria"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.riesgo_categoría_prioritaria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_categoria_have__riesgo_categoría_prioritaria"
+			        }
+			      ]
+			    },
+			    "entity__medida_has_categoría_prioritaria": {
+			      "Binding": {
+			        "ConceptualEntity": "_MEDIDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity__medida": {
+			          "Target": {
+			            "Entity": "entity__medida"
+			          }
+			        },
+			        "entity__medida.categoría_prioritaria": {
+			          "Target": {
+			            "Entity": "entity__medida.categoría_prioritaria"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity__medida"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.categoría_prioritaria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Phrasing_medidas_have_categoría_prioritaria"
+			        }
+			      ]
+			    },
+			    "out_dimensione_has_entity__medida_prevalencia_desfavorable": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DIMENSIONES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dimensione": {
+			          "Target": {
+			            "Entity": "out_dimensione"
+			          }
+			        },
+			        "entity__medida.prevalencia_desfavorable": {
+			          "Target": {
+			            "Entity": "entity__medida.prevalencia_desfavorable"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dimensione"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.prevalencia_desfavorable"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dimensione_have_prevalencia_desfavorable"
+			        }
+			      ]
+			    },
+			    "out_dimensione_has_entity__medida_intensidad_dimensional": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DIMENSIONES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dimensione": {
+			          "Target": {
+			            "Entity": "out_dimensione"
+			          }
+			        },
+			        "entity__medida.intensidad_dimensional": {
+			          "Target": {
+			            "Entity": "entity__medida.intensidad_dimensional"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dimensione"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.intensidad_dimensional"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dimensione_have_intensidad_dimensional"
+			        }
+			      ]
+			    },
+			    "out_encuesta_has_entity__medida_alto_o_muy_alto": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_ENCUESTAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_encuesta": {
+			          "Target": {
+			            "Entity": "out_encuesta"
+			          }
+			        },
+			        "entity__medida.alto_o_muy_alto": {
+			          "Target": {
+			            "Entity": "entity__medida.alto_o_muy_alto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_encuesta"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.alto_o_muy_alto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_encuesta_have__alto_o_muy_alto"
+			        }
+			      ]
+			    },
+			    "out_encuesta_has_entity__medida_personas_alto_o_muy_alto": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_ENCUESTAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_encuesta": {
+			          "Target": {
+			            "Entity": "out_encuesta"
+			          }
+			        },
+			        "entity__medida.personas_alto_o_muy_alto": {
+			          "Target": {
+			            "Entity": "entity__medida.personas_alto_o_muy_alto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_encuesta"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.personas_alto_o_muy_alto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_encuesta_have_personas_alto_o_muy_alto"
+			        }
+			      ]
+			    },
+			    "out_encuesta_has_entity__medida_personas_muy_alto": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_ENCUESTAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_encuesta": {
+			          "Target": {
+			            "Entity": "out_encuesta"
+			          }
+			        },
+			        "entity__medida.personas_muy_alto": {
+			          "Target": {
+			            "Entity": "entity__medida.personas_muy_alto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_encuesta"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.personas_muy_alto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_encuesta_have_personas_muy_alto"
+			        }
+			      ]
+			    },
+			    "out_encuesta_has_entity__medida_personas_alto": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_ENCUESTAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_encuesta": {
+			          "Target": {
+			            "Entity": "out_encuesta"
+			          }
+			        },
+			        "entity__medida.personas_alto": {
+			          "Target": {
+			            "Entity": "entity__medida.personas_alto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_encuesta"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.personas_alto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_encuesta_have_personas_alto"
+			        }
+			      ]
+			    },
+			    "out_encuesta_has_entity__medida_promedio_CFINAL": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_ENCUESTAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_encuesta": {
+			          "Target": {
+			            "Entity": "out_encuesta"
+			          }
+			        },
+			        "entity__medida.promedio_CFINAL": {
+			          "Target": {
+			            "Entity": "entity__medida.promedio_CFINAL"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_encuesta"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.promedio_CFINAL"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_encuesta_have_promedio_CFINAL"
+			        }
+			      ]
+			    },
+			    "out_encuesta_has_entity__medida_total_encuestas": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_ENCUESTAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_encuesta": {
+			          "Target": {
+			            "Entity": "out_encuesta"
+			          }
+			        },
+			        "entity__medida.total_encuestas": {
+			          "Target": {
+			            "Entity": "entity__medida.total_encuestas"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_encuesta"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.total_encuestas"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_encuesta_have_total_encuestas"
+			        }
+			      ]
+			    },
+			    "dim_riesgo_has_nivel_riesgo": {
+			      "Binding": {
+			        "ConceptualEntity": "DIM_RIESGO"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_riesgo": {
+			          "Target": {
+			            "Entity": "dim_riesgo"
+			          }
+			        },
+			        "dim_riesgo.nivel_riesgo": {
+			          "Target": {
+			            "Entity": "dim_riesgo.nivel_riesgo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_riesgo"
+			            },
+			            "Object": {
+			              "Role": "dim_riesgo.nivel_riesgo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_riesgos_have_nivel_riesgos"
+			        }
+			      ]
+			    },
+			    "out_encuesta_has_dim_campaña_HTML_KPI_riesgo": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_ENCUESTAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_encuesta": {
+			          "Target": {
+			            "Entity": "out_encuesta"
+			          }
+			        },
+			        "dim_campaña.HTML_KPI_riesgo": {
+			          "Target": {
+			            "Entity": "dim_campaña.HTML_KPI_riesgo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_encuesta"
+			            },
+			            "Object": {
+			              "Role": "dim_campaña.HTML_KPI_riesgo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_encuesta_have_HTML_KPI_riesgo"
+			        }
+			      ]
+			    },
+			    "dim_campaña_has_aplicación": {
+			      "Binding": {
+			        "ConceptualEntity": "DIM_CAMPAÑA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_campaña": {
+			          "Target": {
+			            "Entity": "dim_campaña"
+			          }
+			        },
+			        "dim_campaña.aplicación": {
+			          "Target": {
+			            "Entity": "dim_campaña.aplicación"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_campaña"
+			            },
+			            "Object": {
+			              "Role": "dim_campaña.aplicación"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_campañas_have_aplicacións"
+			        }
+			      ]
+			    },
+			    "dim_campaña_has_año": {
+			      "Binding": {
+			        "ConceptualEntity": "DIM_CAMPAÑA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_campaña": {
+			          "Target": {
+			            "Entity": "dim_campaña"
+			          }
+			        },
+			        "dim_campaña.año": {
+			          "Target": {
+			            "Entity": "dim_campaña.año"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_campaña"
+			            },
+			            "Object": {
+			              "Role": "dim_campaña.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_campañas_have_años"
+			        }
+			      ]
+			    },
+			    "dim_campaña_has_hospital": {
+			      "Binding": {
+			        "ConceptualEntity": "DIM_CAMPAÑA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_campaña": {
+			          "Target": {
+			            "Entity": "dim_campaña"
+			          }
+			        },
+			        "dim_campaña.hospital": {
+			          "Target": {
+			            "Entity": "dim_campaña.hospital"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_campaña"
+			            },
+			            "Object": {
+			              "Role": "dim_campaña.hospital"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_campañas_have_hospitals"
+			        }
+			      ]
+			    },
+			    "dim_campaña_has_id_campaña": {
+			      "Binding": {
+			        "ConceptualEntity": "DIM_CAMPAÑA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_campaña": {
+			          "Target": {
+			            "Entity": "dim_campaña"
+			          }
+			        },
+			        "dim_campaña.id_campaña": {
+			          "Target": {
+			            "Entity": "dim_campaña.id_campaña"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_campaña"
+			            },
+			            "Object": {
+			              "Role": "dim_campaña.id_campaña"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_campañas_have_id_campañas"
+			        }
+			      ]
+			    },
+			    "out_resultado_general_has_orden_riesgo": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_RESULTADO_GENERAL"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_resultado_general": {
+			          "Target": {
+			            "Entity": "out_resultado_general"
+			          }
+			        },
+			        "out_resultado_general.orden_riesgo": {
+			          "Target": {
+			            "Entity": "out_resultado_general.orden_riesgo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_resultado_general"
+			            },
+			            "Object": {
+			              "Role": "out_resultado_general.orden_riesgo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_resultado_general_have_orden_riesgos"
+			        }
+			      ]
+			    },
+			    "out_resultado_general_has_porcentaje_riesgo": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_RESULTADO_GENERAL"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_resultado_general": {
+			          "Target": {
+			            "Entity": "out_resultado_general"
+			          }
+			        },
+			        "out_resultado_general.porcentaje_riesgo": {
+			          "Target": {
+			            "Entity": "out_resultado_general.porcentaje_riesgo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_resultado_general"
+			            },
+			            "Object": {
+			              "Role": "out_resultado_general.porcentaje_riesgo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_resultado_general_have_porcentaje_riesgos"
+			        }
+			      ]
+			    },
+			    "out_resultado_general_has_total_persona": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_RESULTADO_GENERAL"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_resultado_general": {
+			          "Target": {
+			            "Entity": "out_resultado_general"
+			          }
+			        },
+			        "out_resultado_general.total_persona": {
+			          "Target": {
+			            "Entity": "out_resultado_general.total_persona"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_resultado_general"
+			            },
+			            "Object": {
+			              "Role": "out_resultado_general.total_persona"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_resultado_general_have_total_personae"
+			        }
+			      ]
+			    },
+			    "out_resultado_general_has_persona": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_RESULTADO_GENERAL"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_resultado_general": {
+			          "Target": {
+			            "Entity": "out_resultado_general"
+			          }
+			        },
+			        "out_resultado_general.persona": {
+			          "Target": {
+			            "Entity": "out_resultado_general.persona"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_resultado_general"
+			            },
+			            "Object": {
+			              "Role": "out_resultado_general.persona"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_resultado_general_have_personae"
+			        }
+			      ]
+			    },
+			    "out_resultado_general_has_nivel_riesgo": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_RESULTADO_GENERAL"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_resultado_general": {
+			          "Target": {
+			            "Entity": "out_resultado_general"
+			          }
+			        },
+			        "out_resultado_general.nivel_riesgo": {
+			          "Target": {
+			            "Entity": "out_resultado_general.nivel_riesgo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_resultado_general"
+			            },
+			            "Object": {
+			              "Role": "out_resultado_general.nivel_riesgo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_resultado_general_have_nivel_riesgos"
+			        }
+			      ]
+			    },
+			    "out_resultado_general_has_aplicación": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_RESULTADO_GENERAL"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_resultado_general": {
+			          "Target": {
+			            "Entity": "out_resultado_general"
+			          }
+			        },
+			        "out_resultado_general.aplicación": {
+			          "Target": {
+			            "Entity": "out_resultado_general.aplicación"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_resultado_general"
+			            },
+			            "Object": {
+			              "Role": "out_resultado_general.aplicación"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_resultado_general_have_aplicacións"
+			        }
+			      ]
+			    },
+			    "out_resultado_general_has_año": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_RESULTADO_GENERAL"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_resultado_general": {
+			          "Target": {
+			            "Entity": "out_resultado_general"
+			          }
+			        },
+			        "out_resultado_general.año": {
+			          "Target": {
+			            "Entity": "out_resultado_general.año"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_resultado_general"
+			            },
+			            "Object": {
+			              "Role": "out_resultado_general.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_resultado_general_have_años"
+			        }
+			      ]
+			    },
+			    "out_resultado_general_has_hospital": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_RESULTADO_GENERAL"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_resultado_general": {
+			          "Target": {
+			            "Entity": "out_resultado_general"
+			          }
+			        },
+			        "out_resultado_general.hospital": {
+			          "Target": {
+			            "Entity": "out_resultado_general.hospital"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_resultado_general"
+			            },
+			            "Object": {
+			              "Role": "out_resultado_general.hospital"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_resultado_general_have_hospitals"
+			        }
+			      ]
+			    },
+			    "out_controle_has_detalle_control": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CONTROLES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_controle": {
+			          "Target": {
+			            "Entity": "out_controle"
+			          }
+			        },
+			        "out_controle.detalle_control": {
+			          "Target": {
+			            "Entity": "out_controle.detalle_control"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_controle"
+			            },
+			            "Object": {
+			              "Role": "out_controle.detalle_control"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_controle_have_detalle_controls"
+			        }
+			      ]
+			    },
+			    "out_controle_has_diferencia": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CONTROLES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_controle": {
+			          "Target": {
+			            "Entity": "out_controle"
+			          }
+			        },
+			        "out_controle.diferencia": {
+			          "Target": {
+			            "Entity": "out_controle.diferencia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_controle"
+			            },
+			            "Object": {
+			              "Role": "out_controle.diferencia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_controle_have_diferencias"
+			        }
+			      ]
+			    },
+			    "out_controle_has_estado_control": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CONTROLES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_controle": {
+			          "Target": {
+			            "Entity": "out_controle"
+			          }
+			        },
+			        "out_controle.estado_control": {
+			          "Target": {
+			            "Entity": "out_controle.estado_control"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_controle"
+			            },
+			            "Object": {
+			              "Role": "out_controle.estado_control"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_controle_have_estado_controls"
+			        }
+			      ]
+			    },
+			    "out_controle_has_resultado_esperado": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CONTROLES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_controle": {
+			          "Target": {
+			            "Entity": "out_controle"
+			          }
+			        },
+			        "out_controle.resultado_esperado": {
+			          "Target": {
+			            "Entity": "out_controle.resultado_esperado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_controle"
+			            },
+			            "Object": {
+			              "Role": "out_controle.resultado_esperado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_controle_have_resultado_esperados"
+			        }
+			      ]
+			    },
+			    "out_controle_has_resultado_obtenido": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CONTROLES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_controle": {
+			          "Target": {
+			            "Entity": "out_controle"
+			          }
+			        },
+			        "out_controle.resultado_obtenido": {
+			          "Target": {
+			            "Entity": "out_controle.resultado_obtenido"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_controle"
+			            },
+			            "Object": {
+			              "Role": "out_controle.resultado_obtenido"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_controle_have_resultado_obtenidos"
+			        }
+			      ]
+			    },
+			    "out_controle_has_control": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CONTROLES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_controle": {
+			          "Target": {
+			            "Entity": "out_controle"
+			          }
+			        },
+			        "out_controle.control": {
+			          "Target": {
+			            "Entity": "out_controle.control"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_controle"
+			            },
+			            "Object": {
+			              "Role": "out_controle.control"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_controle_have_controls"
+			        }
+			      ]
+			    },
+			    "out_categoria_has_orden_riesgo": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CATEGORIAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_categoria": {
+			          "Target": {
+			            "Entity": "out_categoria"
+			          }
+			        },
+			        "out_categoria.orden_riesgo": {
+			          "Target": {
+			            "Entity": "out_categoria.orden_riesgo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_categoria"
+			            },
+			            "Object": {
+			              "Role": "out_categoria.orden_riesgo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_categoria_have_orden_riesgos"
+			        }
+			      ]
+			    },
+			    "out_categoria_has_porcentaje_categoria": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CATEGORIAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_categoria": {
+			          "Target": {
+			            "Entity": "out_categoria"
+			          }
+			        },
+			        "out_categoria.porcentaje_categoria": {
+			          "Target": {
+			            "Entity": "out_categoria.porcentaje_categoria"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_categoria"
+			            },
+			            "Object": {
+			              "Role": "out_categoria.porcentaje_categoria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_categoria_have_porcentaje_categorias"
+			        }
+			      ]
+			    },
+			    "out_categoria_has_total_persona": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CATEGORIAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_categoria": {
+			          "Target": {
+			            "Entity": "out_categoria"
+			          }
+			        },
+			        "out_categoria.total_persona": {
+			          "Target": {
+			            "Entity": "out_categoria.total_persona"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_categoria"
+			            },
+			            "Object": {
+			              "Role": "out_categoria.total_persona"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_categoria_have_total_personae"
+			        }
+			      ]
+			    },
+			    "out_categoria_has_persona": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CATEGORIAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_categoria": {
+			          "Target": {
+			            "Entity": "out_categoria"
+			          }
+			        },
+			        "out_categoria.persona": {
+			          "Target": {
+			            "Entity": "out_categoria.persona"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_categoria"
+			            },
+			            "Object": {
+			              "Role": "out_categoria.persona"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_categoria_have_personae"
+			        }
+			      ]
+			    },
+			    "out_categoria_has_nivel_riesgo_categoria": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CATEGORIAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_categoria": {
+			          "Target": {
+			            "Entity": "out_categoria"
+			          }
+			        },
+			        "out_categoria.nivel_riesgo_categoria": {
+			          "Target": {
+			            "Entity": "out_categoria.nivel_riesgo_categoria"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_categoria"
+			            },
+			            "Object": {
+			              "Role": "out_categoria.nivel_riesgo_categoria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_categoria_have_nivel_riesgo_categorias"
+			        }
+			      ]
+			    },
+			    "out_categoria_has_categoría": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CATEGORIAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_categoria": {
+			          "Target": {
+			            "Entity": "out_categoria"
+			          }
+			        },
+			        "out_categoria.categoría": {
+			          "Target": {
+			            "Entity": "out_categoria.categoría"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_categoria"
+			            },
+			            "Object": {
+			              "Role": "out_categoria.categoría"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_categoria_have_categorías"
+			        }
+			      ]
+			    },
+			    "out_categoria_has_aplicación": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CATEGORIAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_categoria": {
+			          "Target": {
+			            "Entity": "out_categoria"
+			          }
+			        },
+			        "out_categoria.aplicación": {
+			          "Target": {
+			            "Entity": "out_categoria.aplicación"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_categoria"
+			            },
+			            "Object": {
+			              "Role": "out_categoria.aplicación"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_categoria_have_aplicacións"
+			        }
+			      ]
+			    },
+			    "out_categoria_has_año": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CATEGORIAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_categoria": {
+			          "Target": {
+			            "Entity": "out_categoria"
+			          }
+			        },
+			        "out_categoria.año": {
+			          "Target": {
+			            "Entity": "out_categoria.año"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_categoria"
+			            },
+			            "Object": {
+			              "Role": "out_categoria.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_categoria_have_años"
+			        }
+			      ]
+			    },
+			    "out_categoria_has_hospital": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_CATEGORIAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_categoria": {
+			          "Target": {
+			            "Entity": "out_categoria"
+			          }
+			        },
+			        "out_categoria.hospital": {
+			          "Target": {
+			            "Entity": "out_categoria.hospital"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_categoria"
+			            },
+			            "Object": {
+			              "Role": "out_categoria.hospital"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_categoria_have_hospitals"
+			        }
+			      ]
+			    },
+			    "out_dominio_has_orden_riesgo": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DOMINIOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dominio": {
+			          "Target": {
+			            "Entity": "out_dominio"
+			          }
+			        },
+			        "out_dominio.orden_riesgo": {
+			          "Target": {
+			            "Entity": "out_dominio.orden_riesgo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dominio"
+			            },
+			            "Object": {
+			              "Role": "out_dominio.orden_riesgo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dominio_have_orden_riesgos"
+			        }
+			      ]
+			    },
+			    "out_dominio_has_porcentaje": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DOMINIOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dominio": {
+			          "Target": {
+			            "Entity": "out_dominio"
+			          }
+			        },
+			        "out_dominio.porcentaje": {
+			          "Target": {
+			            "Entity": "out_dominio.porcentaje"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dominio"
+			            },
+			            "Object": {
+			              "Role": "out_dominio.porcentaje"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dominio_have_porcentajes"
+			        }
+			      ]
+			    },
+			    "out_dominio_has_total_persona": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DOMINIOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dominio": {
+			          "Target": {
+			            "Entity": "out_dominio"
+			          }
+			        },
+			        "out_dominio.total_persona": {
+			          "Target": {
+			            "Entity": "out_dominio.total_persona"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dominio"
+			            },
+			            "Object": {
+			              "Role": "out_dominio.total_persona"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dominio_have_total_personae"
+			        }
+			      ]
+			    },
+			    "out_dominio_has_persona": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DOMINIOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dominio": {
+			          "Target": {
+			            "Entity": "out_dominio"
+			          }
+			        },
+			        "out_dominio.persona": {
+			          "Target": {
+			            "Entity": "out_dominio.persona"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dominio"
+			            },
+			            "Object": {
+			              "Role": "out_dominio.persona"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dominio_have_personae"
+			        }
+			      ]
+			    },
+			    "out_dominio_has_nivel_riesgo_dominio": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DOMINIOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dominio": {
+			          "Target": {
+			            "Entity": "out_dominio"
+			          }
+			        },
+			        "out_dominio.nivel_riesgo_dominio": {
+			          "Target": {
+			            "Entity": "out_dominio.nivel_riesgo_dominio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dominio"
+			            },
+			            "Object": {
+			              "Role": "out_dominio.nivel_riesgo_dominio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dominio_have_nivel_riesgo_dominios"
+			        }
+			      ]
+			    },
+			    "out_dominio_has_dominio": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DOMINIOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dominio": {
+			          "Target": {
+			            "Entity": "out_dominio"
+			          }
+			        },
+			        "out_dominio.dominio": {
+			          "Target": {
+			            "Entity": "out_dominio.dominio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dominio"
+			            },
+			            "Object": {
+			              "Role": "out_dominio.dominio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dominio_have_dominios"
+			        }
+			      ]
+			    },
+			    "out_dominio_has_aplicación": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DOMINIOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dominio": {
+			          "Target": {
+			            "Entity": "out_dominio"
+			          }
+			        },
+			        "out_dominio.aplicación": {
+			          "Target": {
+			            "Entity": "out_dominio.aplicación"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dominio"
+			            },
+			            "Object": {
+			              "Role": "out_dominio.aplicación"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dominio_have_aplicacións"
+			        }
+			      ]
+			    },
+			    "out_dominio_has_año": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DOMINIOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dominio": {
+			          "Target": {
+			            "Entity": "out_dominio"
+			          }
+			        },
+			        "out_dominio.año": {
+			          "Target": {
+			            "Entity": "out_dominio.año"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dominio"
+			            },
+			            "Object": {
+			              "Role": "out_dominio.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dominio_have_años"
+			        }
+			      ]
+			    },
+			    "out_dominio_has_hospital": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DOMINIOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dominio": {
+			          "Target": {
+			            "Entity": "out_dominio"
+			          }
+			        },
+			        "out_dominio.hospital": {
+			          "Target": {
+			            "Entity": "out_dominio.hospital"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dominio"
+			            },
+			            "Object": {
+			              "Role": "out_dominio.hospital"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dominio_have_hospitals"
+			        }
+			      ]
+			    },
+			    "out_dimensione_has_intensidad_relativa": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DIMENSIONES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dimensione": {
+			          "Target": {
+			            "Entity": "out_dimensione"
+			          }
+			        },
+			        "out_dimensione.intensidad_relativa": {
+			          "Target": {
+			            "Entity": "out_dimensione.intensidad_relativa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dimensione"
+			            },
+			            "Object": {
+			              "Role": "out_dimensione.intensidad_relativa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dimensione_have_intensidad_relativas"
+			        }
+			      ]
+			    },
+			    "out_dimensione_has_maximo_aplicable": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DIMENSIONES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dimensione": {
+			          "Target": {
+			            "Entity": "out_dimensione"
+			          }
+			        },
+			        "out_dimensione.maximo_aplicable": {
+			          "Target": {
+			            "Entity": "out_dimensione.maximo_aplicable"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dimensione"
+			            },
+			            "Object": {
+			              "Role": "out_dimensione.maximo_aplicable"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dimensione_have_maximo_aplicables"
+			        }
+			      ]
+			    },
+			    "out_dimensione_has_respuestas_desfavorable": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DIMENSIONES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dimensione": {
+			          "Target": {
+			            "Entity": "out_dimensione"
+			          }
+			        },
+			        "out_dimensione.respuestas_desfavorable": {
+			          "Target": {
+			            "Entity": "out_dimensione.respuestas_desfavorable"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dimensione"
+			            },
+			            "Object": {
+			              "Role": "out_dimensione.respuestas_desfavorable"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dimensione_have_respuestas_desfavorables"
+			        }
+			      ]
+			    },
+			    "out_dimensione_has_respuestas_valida": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DIMENSIONES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dimensione": {
+			          "Target": {
+			            "Entity": "out_dimensione"
+			          }
+			        },
+			        "out_dimensione.respuestas_valida": {
+			          "Target": {
+			            "Entity": "out_dimensione.respuestas_valida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dimensione"
+			            },
+			            "Object": {
+			              "Role": "out_dimensione.respuestas_valida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dimensione_have_respuestas_validas"
+			        }
+			      ]
+			    },
+			    "out_dimensione_has_cdim": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DIMENSIONES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dimensione": {
+			          "Target": {
+			            "Entity": "out_dimensione"
+			          }
+			        },
+			        "out_dimensione.cdim": {
+			          "Target": {
+			            "Entity": "out_dimensione.cdim"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dimensione"
+			            },
+			            "Object": {
+			              "Role": "out_dimensione.cdim"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dimensione_have_cdims"
+			        }
+			      ]
+			    },
+			    "out_dimensione_has_dimensión": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DIMENSIONES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dimensione": {
+			          "Target": {
+			            "Entity": "out_dimensione"
+			          }
+			        },
+			        "out_dimensione.dimensión": {
+			          "Target": {
+			            "Entity": "out_dimensione.dimensión"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dimensione"
+			            },
+			            "Object": {
+			              "Role": "out_dimensione.dimensión"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dimensione_have_dimensións"
+			        }
+			      ]
+			    },
+			    "out_dimensione_has_dominio": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DIMENSIONES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dimensione": {
+			          "Target": {
+			            "Entity": "out_dimensione"
+			          }
+			        },
+			        "out_dimensione.dominio": {
+			          "Target": {
+			            "Entity": "out_dimensione.dominio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dimensione"
+			            },
+			            "Object": {
+			              "Role": "out_dimensione.dominio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dimensione_have_dominios"
+			        }
+			      ]
+			    },
+			    "out_dimensione_has_categoría": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DIMENSIONES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dimensione": {
+			          "Target": {
+			            "Entity": "out_dimensione"
+			          }
+			        },
+			        "out_dimensione.categoría": {
+			          "Target": {
+			            "Entity": "out_dimensione.categoría"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dimensione"
+			            },
+			            "Object": {
+			              "Role": "out_dimensione.categoría"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dimensione_have_categorías"
+			        }
+			      ]
+			    },
+			    "out_dimensione_has_id_encuesta": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DIMENSIONES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dimensione": {
+			          "Target": {
+			            "Entity": "out_dimensione"
+			          }
+			        },
+			        "out_dimensione.id_encuesta": {
+			          "Target": {
+			            "Entity": "out_dimensione.id_encuesta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dimensione"
+			            },
+			            "Object": {
+			              "Role": "out_dimensione.id_encuesta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dimensione_have_id_encuestas"
+			        }
+			      ]
+			    },
+			    "out_dimensione_has_aplicación": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DIMENSIONES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dimensione": {
+			          "Target": {
+			            "Entity": "out_dimensione"
+			          }
+			        },
+			        "out_dimensione.aplicación": {
+			          "Target": {
+			            "Entity": "out_dimensione.aplicación"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dimensione"
+			            },
+			            "Object": {
+			              "Role": "out_dimensione.aplicación"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dimensione_have_aplicacións"
+			        }
+			      ]
+			    },
+			    "out_dimensione_has_año": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DIMENSIONES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dimensione": {
+			          "Target": {
+			            "Entity": "out_dimensione"
+			          }
+			        },
+			        "out_dimensione.año": {
+			          "Target": {
+			            "Entity": "out_dimensione.año"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dimensione"
+			            },
+			            "Object": {
+			              "Role": "out_dimensione.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dimensione_have_años"
+			        }
+			      ]
+			    },
+			    "out_dimensione_has_hospital": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_DIMENSIONES"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_dimensione": {
+			          "Target": {
+			            "Entity": "out_dimensione"
+			          }
+			        },
+			        "out_dimensione.hospital": {
+			          "Target": {
+			            "Entity": "out_dimensione.hospital"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_dimensione"
+			            },
+			            "Object": {
+			              "Role": "out_dimensione.hospital"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_dimensione_have_hospitals"
+			        }
+			      ]
+			    },
+			    "out_encuesta_has_nivel_riesgo": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_ENCUESTAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_encuesta": {
+			          "Target": {
+			            "Entity": "out_encuesta"
+			          }
+			        },
+			        "out_encuesta.nivel_riesgo": {
+			          "Target": {
+			            "Entity": "out_encuesta.nivel_riesgo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_encuesta"
+			            },
+			            "Object": {
+			              "Role": "out_encuesta.nivel_riesgo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_encuesta_have_nivel_riesgos"
+			        }
+			      ]
+			    },
+			    "out_encuesta_has_cfinal": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_ENCUESTAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_encuesta": {
+			          "Target": {
+			            "Entity": "out_encuesta"
+			          }
+			        },
+			        "out_encuesta.cfinal": {
+			          "Target": {
+			            "Entity": "out_encuesta.cfinal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_encuesta"
+			            },
+			            "Object": {
+			              "Role": "out_encuesta.cfinal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_encuesta_have_cfinals"
+			        }
+			      ]
+			    },
+			    "out_encuesta_has_id_encuesta": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_ENCUESTAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_encuesta": {
+			          "Target": {
+			            "Entity": "out_encuesta"
+			          }
+			        },
+			        "out_encuesta.id_encuesta": {
+			          "Target": {
+			            "Entity": "out_encuesta.id_encuesta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_encuesta"
+			            },
+			            "Object": {
+			              "Role": "out_encuesta.id_encuesta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_encuesta_have_id_encuestas"
+			        }
+			      ]
+			    },
+			    "out_encuesta_has_aplicación": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_ENCUESTAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_encuesta": {
+			          "Target": {
+			            "Entity": "out_encuesta"
+			          }
+			        },
+			        "out_encuesta.aplicación": {
+			          "Target": {
+			            "Entity": "out_encuesta.aplicación"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_encuesta"
+			            },
+			            "Object": {
+			              "Role": "out_encuesta.aplicación"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_encuesta_have_aplicacións"
+			        }
+			      ]
+			    },
+			    "out_encuesta_has_año": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_ENCUESTAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_encuesta": {
+			          "Target": {
+			            "Entity": "out_encuesta"
+			          }
+			        },
+			        "out_encuesta.año": {
+			          "Target": {
+			            "Entity": "out_encuesta.año"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_encuesta"
+			            },
+			            "Object": {
+			              "Role": "out_encuesta.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_encuesta_have_años"
+			        }
+			      ]
+			    },
+			    "out_encuesta_has_hospital": {
+			      "Binding": {
+			        "ConceptualEntity": "OUT_ENCUESTAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "out_encuesta": {
+			          "Target": {
+			            "Entity": "out_encuesta"
+			          }
+			        },
+			        "out_encuesta.hospital": {
+			          "Target": {
+			            "Entity": "out_encuesta.hospital"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "out_encuesta"
+			            },
+			            "Object": {
+			              "Role": "out_encuesta.hospital"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "out_encuesta_have_hospitals"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

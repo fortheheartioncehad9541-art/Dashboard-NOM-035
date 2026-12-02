@@ -1,0 +1,470 @@
+table _MEDIDAS
+	lineageTag: 4a1db268-b5ce-4c3b-a2c6-13be9ac16f3d
+
+	measure 'Total Encuestas' =
+			
+			DISTINCTCOUNT(
+			    OUT_ENCUESTAS[ID_ENCUESTA]
+			)
+		formatString: 0
+		lineageTag: 97f8fb3d-7f53-43f0-8f12-77f13349ddfd
+
+	measure 'Promedio CFINAL' =
+			
+			AVERAGE(
+			    OUT_ENCUESTAS[CFINAL]
+			)
+		lineageTag: 141233a3-b7e1-4af3-a5a2-8a5f80f5fce9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Personas Alto' =
+			
+			CALCULATE(
+			    [Total Encuestas],
+			    OUT_ENCUESTAS[NIVEL_RIESGO] = "Alto"
+			)
+		formatString: 0
+		lineageTag: 430ff191-128f-4d7c-87ef-5d552b5b7aa7
+
+	measure 'Personas Muy Alto' =
+			
+			CALCULATE(
+			    [Total Encuestas],
+			    OUT_ENCUESTAS[NIVEL_RIESGO] = "Muy alto"
+			)
+		formatString: 0
+		lineageTag: 0bfd0472-7ae7-49e0-95c8-d263efd10370
+
+	measure 'Personas Alto o Muy Alto' =
+			
+			[Personas Alto] + [Personas Muy Alto]
+		formatString: 0
+		lineageTag: 02a789a6-cdfd-4402-9b31-a9fb3df47982
+
+	measure '% Alto o Muy Alto' =
+			
+			DIVIDE(
+			    [Personas Alto o Muy Alto],
+			    [Total Encuestas]
+			)
+		lineageTag: 35c56dd9-cbff-4989-9010-f17e4c8f46eb
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Intensidad Dimensional' =
+			
+			DIVIDE(
+			    SUM(OUT_DIMENSIONES[CDIM]),
+			    SUM(OUT_DIMENSIONES[MAXIMO_APLICABLE])
+			)
+		lineageTag: d9aa68d1-79cf-44f2-b8f1-a1fd8be0529f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Prevalencia Desfavorable' =
+			
+			DIVIDE(
+			    SUM(OUT_DIMENSIONES[RESPUESTAS_DESFAVORABLES]),
+			    SUM(OUT_DIMENSIONES[RESPUESTAS_VALIDAS])
+			)
+		lineageTag: 10fe8e5a-0436-45d9-8421-c84b7f911bf9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Categoría Prioritaria' =
+			
+			VAR TablaCategorias =
+			    ADDCOLUMNS(
+			        VALUES(OUT_CATEGORIAS[CATEGORÍA]),
+			        "__PersonasRiesgo",
+			            CALCULATE(
+			                SUM(OUT_CATEGORIAS[PERSONAS]),
+			                OUT_CATEGORIAS[NIVEL_RIESGO_CATEGORIA]
+			                    IN {"Alto", "Muy alto"}
+			            )
+			    )
+			
+			VAR CategoriaTop =
+			    TOPN(
+			        1,
+			        TablaCategorias,
+			        [__PersonasRiesgo], DESC,
+			        OUT_CATEGORIAS[CATEGORÍA], ASC
+			    )
+			
+			RETURN
+			    CONCATENATEX(
+			        CategoriaTop,
+			        OUT_CATEGORIAS[CATEGORÍA],
+			        ""
+			    )
+		lineageTag: d9a30607-479c-4b03-ad1b-e0ee9d6b3475
+
+	measure '% Riesgo categoría prioritaria' =
+			
+			VAR TablaCategorias =
+			    ADDCOLUMNS(
+			        VALUES(OUT_CATEGORIAS[CATEGORÍA]),
+			        "__PersonasRiesgo",
+			            CALCULATE(
+			                SUM(OUT_CATEGORIAS[PERSONAS]),
+			                OUT_CATEGORIAS[NIVEL_RIESGO_CATEGORIA]
+			                    IN {"Alto", "Muy alto"}
+			            )
+			    )
+			
+			VAR CategoriaTop =
+			    TOPN(
+			        1,
+			        TablaCategorias,
+			        [__PersonasRiesgo], DESC,
+			        OUT_CATEGORIAS[CATEGORÍA], ASC
+			    )
+			
+			VAR NombreCategoriaTop =
+			    MAXX(
+			        CategoriaTop,
+			        OUT_CATEGORIAS[CATEGORÍA]
+			    )
+			
+			RETURN
+			    CALCULATE(
+			        SUM(OUT_CATEGORIAS[PORCENTAJE_CATEGORIA]),
+			        OUT_CATEGORIAS[CATEGORÍA] = NombreCategoriaTop,
+			        OUT_CATEGORIAS[NIVEL_RIESGO_CATEGORIA]
+			            IN {"Alto", "Muy alto"}
+			    )
+		lineageTag: 74796b00-387d-4324-8dcc-954131055bdd
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '% Categoría' = ```
+			
+			SUM(
+			    OUT_CATEGORIAS[PORCENTAJE_CATEGORIA]
+			)
+			
+			```
+		lineageTag: f0f90742-8ad8-4b2e-a890-f57c728f7d0a
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Color Máximo Categoría' =
+			
+			VAR NivelActual =
+			    SELECTEDVALUE(
+			        OUT_CATEGORIAS[NIVEL_RIESGO_CATEGORIA]
+			    )
+			
+			VAR PorcentajeActual =
+			    [% Categoría]
+			
+			VAR PorcentajeMaximoFila =
+			    MAXX(
+			        CALCULATETABLE(
+			            VALUES(
+			                OUT_CATEGORIAS[NIVEL_RIESGO_CATEGORIA]
+			            ),
+			            REMOVEFILTERS(
+			                OUT_CATEGORIAS[NIVEL_RIESGO_CATEGORIA],
+			                OUT_CATEGORIAS[ORDEN_RIESGO]
+			            )
+			        ),
+			        CALCULATE(
+			            [% Categoría],
+			            REMOVEFILTERS(
+			                OUT_CATEGORIAS[ORDEN_RIESGO]
+			            )
+			        )
+			    )
+			
+			VAR EsMaximo =
+			    NOT ISBLANK(PorcentajeActual)
+			        && ABS(PorcentajeActual - PorcentajeMaximoFila) < 0.000001
+			
+			RETURN
+			    IF(
+			        NOT ISINSCOPE(OUT_CATEGORIAS[CATEGORÍA])
+			            || NOT ISINSCOPE(
+			                OUT_CATEGORIAS[NIVEL_RIESGO_CATEGORIA]
+			            ),
+			        "#FFFFFF",
+			        IF(
+			            EsMaximo,
+			            SWITCH(
+			                NivelActual,
+			                "Nulo", "#8ED8E8",
+			                "Bajo", "#62D96B",
+			                "Medio", "#FFE600",
+			                "Alto", "#FFB800",
+			                "Muy alto", "#F52222",
+			                "#FFFFFF"
+			            ),
+			            "#FFFFFF"
+			        )
+			    )
+		lineageTag: 5108a95e-e4ae-408c-adbd-0972fd45d8f4
+
+	measure 'Color Texto Máximo Categoría' =
+			
+			VAR ColorFondo = [Color Máximo Categoría]
+			RETURN
+			    SWITCH(
+			        ColorFondo,
+			        "#F52222", "#FFFFFF",
+			        "#8ED8E8", "#172033",
+			        "#62D96B", "#172033",
+			        "#FFE600", "#172033",
+			        "#FFB800", "#172033",
+			        "#172033"
+			    )
+		lineageTag: a25c111c-bd6d-4d73-9dca-c760fb2e31b2
+
+	measure 'Dominio Prioritario' =
+			
+			VAR TablaDominios =
+			    ADDCOLUMNS(
+			        VALUES(OUT_DOMINIOS[DOMINIO]),
+			        "__PersonasRiesgo",
+			            CALCULATE(
+			                SUM(OUT_DOMINIOS[PERSONAS]),
+			                OUT_DOMINIOS[NIVEL_RIESGO_DOMINIO]
+			                    IN {"Alto", "Muy alto"}
+			            )
+			    )
+			
+			VAR DominioTop =
+			    TOPN(
+			        1,
+			        TablaDominios,
+			        [__PersonasRiesgo], DESC,
+			        OUT_DOMINIOS[DOMINIO], ASC
+			    )
+			
+			RETURN
+			    CONCATENATEX(
+			        DominioTop,
+			        OUT_DOMINIOS[DOMINIO],
+			        ""
+			    )
+		lineageTag: 5d282ace-9e74-4587-bed4-ccac3ae0d1e5
+
+	measure '% Riesgo Dominio Prioritario' =
+			
+			VAR TablaDominios =
+			    ADDCOLUMNS(
+			        VALUES(OUT_DOMINIOS[DOMINIO]),
+			        "__PersonasRiesgo",
+			            CALCULATE(
+			                SUM(OUT_DOMINIOS[PERSONAS]),
+			                OUT_DOMINIOS[NIVEL_RIESGO_DOMINIO]
+			                    IN {"Alto", "Muy alto"}
+			            )
+			    )
+			
+			VAR DominioTop =
+			    TOPN(
+			        1,
+			        TablaDominios,
+			        [__PersonasRiesgo], DESC,
+			        OUT_DOMINIOS[DOMINIO], ASC
+			    )
+			
+			VAR NombreDominioTop =
+			    MAXX(
+			        DominioTop,
+			        OUT_DOMINIOS[DOMINIO]
+			    )
+			
+			RETURN
+			    CALCULATE(
+			        SUM(OUT_DOMINIOS[PORCENTAJE]),
+			        OUT_DOMINIOS[DOMINIO] = NombreDominioTop,
+			        OUT_DOMINIOS[NIVEL_RIESGO_DOMINIO]
+			            IN {"Alto", "Muy alto"}
+			    )
+		lineageTag: 3647df79-c561-4334-b0d5-e078165a09aa
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '% Dominio' =
+			
+			SUM(
+			    OUT_DOMINIOS[PORCENTAJE]
+			)
+		lineageTag: de7547bd-b280-4d6d-9608-0d77323857d0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Color Máximo Dominio' =
+			
+			VAR NivelActual =
+			    SELECTEDVALUE(
+			        OUT_DOMINIOS[NIVEL_RIESGO_DOMINIO]
+			    )
+			
+			VAR PorcentajeActual =
+			    [% Dominio]
+			
+			VAR PorcentajeMaximoFila =
+			    MAXX(
+			        CALCULATETABLE(
+			            VALUES(
+			                OUT_DOMINIOS[NIVEL_RIESGO_DOMINIO]
+			            ),
+			            REMOVEFILTERS(
+			                OUT_DOMINIOS[NIVEL_RIESGO_DOMINIO],
+			                OUT_DOMINIOS[ORDEN_RIESGO]
+			            )
+			        ),
+			        CALCULATE(
+			            [% Dominio],
+			            REMOVEFILTERS(
+			                OUT_DOMINIOS[ORDEN_RIESGO]
+			            )
+			        )
+			    )
+			
+			VAR EsMaximo =
+			    NOT ISBLANK(PorcentajeActual)
+			        && ABS(
+			            PorcentajeActual - PorcentajeMaximoFila
+			        ) < 0.000001
+			
+			RETURN
+			    IF(
+			        NOT ISINSCOPE(OUT_DOMINIOS[DOMINIO])
+			            || NOT ISINSCOPE(
+			                OUT_DOMINIOS[NIVEL_RIESGO_DOMINIO]
+			            ),
+			        "#FFFFFF",
+			        IF(
+			            EsMaximo,
+			            SWITCH(
+			                NivelActual,
+			                "Nulo", "#8ED8E8",
+			                "Bajo", "#62D96B",
+			                "Medio", "#FFE600",
+			                "Alto", "#FFB800",
+			                "Muy alto", "#F52222",
+			                "#FFFFFF"
+			            ),
+			            "#FFFFFF"
+			        )
+			    )
+		lineageTag: 078f75b7-1b61-442b-971a-b4166f989f46
+
+	measure 'Color Texto Máximo Dominio' =
+			
+			VAR ColorFondo =
+			    [Color Máximo Dominio]
+			
+			RETURN
+			    SWITCH(
+			        ColorFondo,
+			        "#F52222", "#FFFFFF",
+			        "#8ED8E8", "#172033",
+			        "#62D96B", "#172033",
+			        "#FFE600", "#172033",
+			        "#FFB800", "#172033",
+			        "#172033"
+			    )
+		lineageTag: 3cd65278-baaa-46d3-ac12-7767af9af1f6
+
+	measure 'Dimensión Mayor Intensidad' =
+			
+			VAR TablaDimensiones =
+			    ADDCOLUMNS(
+			        VALUES(OUT_DIMENSIONES[DIMENSIÓN]),
+			        "__Intensidad",
+			            [Intensidad Dimensional]
+			    )
+			
+			VAR DimensionTop =
+			    TOPN(
+			        1,
+			        TablaDimensiones,
+			        [__Intensidad], DESC,
+			        OUT_DIMENSIONES[DIMENSIÓN], ASC
+			    )
+			
+			RETURN
+			    CONCATENATEX(
+			        DimensionTop,
+			        OUT_DIMENSIONES[DIMENSIÓN],
+			        ""
+			    )
+		lineageTag: 39dd6ff7-02e6-4816-9b41-33ea945a783d
+
+	measure '% Mayor Intensidad Dimensional' =
+			
+			VAR TablaDimensiones =
+			    ADDCOLUMNS(
+			        VALUES(OUT_DIMENSIONES[DIMENSIÓN]),
+			        "__Intensidad",
+			            [Intensidad Dimensional]
+			    )
+			
+			VAR DimensionTop =
+			    TOPN(
+			        1,
+			        TablaDimensiones,
+			        [__Intensidad], DESC,
+			        OUT_DIMENSIONES[DIMENSIÓN], ASC
+			    )
+			
+			RETURN
+			    MAXX(
+			        DimensionTop,
+			        [__Intensidad]
+			    )
+		lineageTag: 48f61931-5eab-4800-be9c-6b51fb62518c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Color Nivel Riesgo Individual' =
+			
+			SWITCH(
+			    SELECTEDVALUE(OUT_ENCUESTAS[NIVEL_RIESGO]),
+			    "Nulo", "#8ED8E8",
+			    "Bajo", "#62D96B",
+			    "Medio", "#FFE600",
+			    "Alto", "#FFB800",
+			    "Muy alto", "#F52222",
+			    "#FFFFFF"
+			)
+		lineageTag: b370240e-333a-4bd3-b746-203e6924dd99
+
+	measure 'Color Texto Nivel Riesgo Individual' =
+			
+			SWITCH(
+			    SELECTEDVALUE(OUT_ENCUESTAS[NIVEL_RIESGO]),
+			    "Muy alto", "#FFFFFF",
+			    "#172033"
+			)
+		lineageTag: cff72610-d9c7-4a70-b08f-d73871ac62b6
+
+	column Medidas
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ca95968c-48c4-43e1-8011-2c96f4546896
+		summarizeBy: sum
+		sourceColumn: Medidas
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _MEDIDAS = m
+		mode: import
+		source =
+				let
+				  Origen = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45WMlSKjQUA", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Medidas = _t]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(Origen, {{"Medidas", Int64.Type}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,7 @@
+expression RutaProyecto = "C:\Users\Aarón\Documents\PROYECTO DASHBOARD NOM 035\" meta [IsParameterQuery=true, Type="Any", IsParameterQueryRequired=true]
+	lineageTag: 74e67bc8-5475-4bc7-9cf8-df7daf06cabd
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Text
+

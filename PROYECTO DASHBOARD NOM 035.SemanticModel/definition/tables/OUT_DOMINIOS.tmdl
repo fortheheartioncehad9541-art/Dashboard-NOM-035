@@ -1,0 +1,110 @@
+table OUT_DOMINIOS
+	lineageTag: f3c89975-66d3-4aea-9f6e-7648fd1ad7df
+
+	column Hospital
+		dataType: string
+		lineageTag: cbef26b1-0c2b-4e5e-aa6c-fd1605610d98
+		summarizeBy: none
+		sourceColumn: Hospital
+
+		annotation SummarizationSetBy = Automatic
+
+	column Año
+		dataType: int64
+		formatString: 0
+		lineageTag: 03671c32-effb-4c85-8ac5-8d1f66d87931
+		summarizeBy: sum
+		sourceColumn: Año
+
+		annotation SummarizationSetBy = Automatic
+
+	column Aplicación
+		dataType: string
+		lineageTag: 0536cf44-ffef-4eae-a464-d01a322c31de
+		summarizeBy: none
+		sourceColumn: Aplicación
+
+		annotation SummarizationSetBy = Automatic
+
+	column DOMINIO
+		dataType: string
+		lineageTag: 18c72945-894b-4909-ad3c-3bd8b1951be1
+		summarizeBy: none
+		sourceColumn: DOMINIO
+
+		annotation SummarizationSetBy = Automatic
+
+	column NIVEL_RIESGO_DOMINIO
+		dataType: string
+		lineageTag: 486d58cb-979c-4fa9-945e-5d605b60c676
+		summarizeBy: none
+		sourceColumn: NIVEL_RIESGO_DOMINIO
+		sortByColumn: ORDEN_RIESGO
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column PERSONAS
+		dataType: int64
+		formatString: 0
+		lineageTag: 5f917b66-3f3b-4b0a-a3d3-df6062b4a586
+		summarizeBy: sum
+		sourceColumn: PERSONAS
+
+		annotation SummarizationSetBy = Automatic
+
+	column TOTAL_PERSONAS
+		dataType: int64
+		formatString: 0
+		lineageTag: 29d59e96-7927-4564-a59b-866f296a51f5
+		summarizeBy: sum
+		sourceColumn: TOTAL_PERSONAS
+
+		annotation SummarizationSetBy = Automatic
+
+	column PORCENTAJE
+		dataType: double
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: aa4a8142-90f5-4c04-9b01-81d7afc2c44c
+		summarizeBy: sum
+		sourceColumn: PORCENTAJE
+
+		annotation SummarizationSetBy = Automatic
+
+	column ORDEN_RIESGO
+		dataType: int64
+		formatString: 0
+		lineageTag: a267d5b6-00c1-4b04-a153-3d2d4e2c463a
+		summarizeBy: sum
+		sourceColumn: ORDEN_RIESGO
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_CAMPAÑA =
+			
+			OUT_DOMINIOS[Hospital]
+			    & "|"
+			    & FORMAT(OUT_DOMINIOS[Año], "0")
+			    & "|"
+			    & OUT_DOMINIOS[Aplicación]
+		lineageTag: 88d62403-a3aa-40f0-a19f-2ff47c20d077
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition OUT_DOMINIOS = m
+		mode: import
+		source =
+				let
+				  Origen = Excel.Workbook(File.Contents(RutaProyecto & "PQ NOM 035.xlsx"), null, true),
+				  #"Navegación 1" = Origen{[Item = "OUT_DOMINIOS", Kind = "Sheet"]}[Data],
+				  #"Encabezados promovidos" = Table.PromoteHeaders(#"Navegación 1", [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"Hospital", type text}, {"Año", Int64.Type}, {"Aplicación", type text}, {"DOMINIO", type text}, {"NIVEL_RIESGO_DOMINIO", type text}, {"PERSONAS", Int64.Type}, {"TOTAL_PERSONAS", Int64.Type}, {"PORCENTAJE", type number}, {"ORDEN_RIESGO", Int64.Type}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegación
+

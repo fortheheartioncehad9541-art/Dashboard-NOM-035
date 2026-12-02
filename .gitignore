@@ -1,0 +1,34 @@
+# Power BI local files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/*.abf
+
+# Power BI temporary files
+*.pbix.tmp
+*.pbit.tmp
+~$*.pbix
+~$*.pbit
+
+# Excel temporary files
+~$*.xlsx
+~$*.xlsm
+*.tmp
+
+# Operating system
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Logs and temporary folders
+*.log
+temp/
+tmp/
+
+# Private or original data
+private/
+internal/
+original-data/
